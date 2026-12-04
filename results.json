@@ -1,0 +1,484 @@
+{
+  "gameweek": 13,
+  "managers": 1000,
+  "players_owned": 190,
+  "players_in_game": 677,
+  "template": [
+    {
+      "name": "Haaland",
+      "team": "MCI",
+      "pos": "FWD",
+      "price": 15.7,
+      "top1000_owned": 0.968,
+      "overall_owned": 0.764
+    },
+    {
+      "name": "Rogers",
+      "team": "CHE",
+      "pos": "MID",
+      "price": 8.1,
+      "top1000_owned": 0.773,
+      "overall_owned": 0.484
+    },
+    {
+      "name": "Van Hecke",
+      "team": "TOT",
+      "pos": "DEF",
+      "price": 5.3,
+      "top1000_owned": 0.772,
+      "overall_owned": 0.244
+    },
+    {
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "pos": "MID",
+      "price": 6.4,
+      "top1000_owned": 0.77,
+      "overall_owned": 0.484
+    },
+    {
+      "name": "Wirtz",
+      "team": "LIV",
+      "pos": "MID",
+      "price": 7.8,
+      "top1000_owned": 0.757,
+      "overall_owned": 0.29100000000000004
+    },
+    {
+      "name": "Tavernier",
+      "team": "BOU",
+      "pos": "MID",
+      "price": 6.9,
+      "top1000_owned": 0.725,
+      "overall_owned": 0.376
+    },
+    {
+      "name": "De Cuyper",
+      "team": "BHA",
+      "pos": "DEF",
+      "price": 5.6,
+      "top1000_owned": 0.706,
+      "overall_owned": 0.515
+    },
+    {
+      "name": "N.Jackson",
+      "team": "AVL",
+      "pos": "FWD",
+      "price": 7.2,
+      "top1000_owned": 0.698,
+      "overall_owned": 0.353
+    },
+    {
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "pos": "DEF",
+      "price": 5.3,
+      "top1000_owned": 0.634,
+      "overall_owned": 0.11
+    },
+    {
+      "name": "Kinsky",
+      "team": "TOT",
+      "pos": "GK",
+      "price": 4.5,
+      "top1000_owned": 0.525,
+      "overall_owned": 0.174
+    },
+    {
+      "name": "Silva",
+      "team": "BOU",
+      "pos": "DEF",
+      "price": 5.2,
+      "top1000_owned": 0.46,
+      "overall_owned": 0.055999999999999994
+    },
+    {
+      "name": "Raya",
+      "team": "ARS",
+      "pos": "GK",
+      "price": 6.2,
+      "top1000_owned": 0.434,
+      "overall_owned": 0.426
+    },
+    {
+      "name": "Konsa",
+      "team": "ARS",
+      "pos": "DEF",
+      "price": 4.8,
+      "top1000_owned": 0.428,
+      "overall_owned": 0.231
+    },
+    {
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "pos": "MID",
+      "price": 7.9,
+      "top1000_owned": 0.411,
+      "overall_owned": 0.125
+    },
+    {
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "pos": "FWD",
+      "price": 6.1,
+      "top1000_owned": 0.39,
+      "overall_owned": 0.212
+    }
+  ],
+  "template_overlap": {
+    "mean_players_in_common": 9.451,
+    "min": 3,
+    "max": 15
+  },
+  "recommenders": {
+    "Popularity (most-owned)": {
+      "@1": {
+        "hit_rate": 0.414,
+        "precision": 0.414
+      },
+      "@3": {
+        "hit_rate": 0.719,
+        "precision": 0.23966666666666667
+      },
+      "@5": {
+        "hit_rate": 0.855,
+        "precision": 0.17099999999999999
+      },
+      "@10": {
+        "hit_rate": 0.929,
+        "precision": 0.09290000000000001
+      }
+    },
+    "User-based CF (50 nearest squads)": {
+      "@1": {
+        "hit_rate": 0.464,
+        "precision": 0.464
+      },
+      "@3": {
+        "hit_rate": 0.78,
+        "precision": 0.26
+      },
+      "@5": {
+        "hit_rate": 0.878,
+        "precision": 0.1756
+      },
+      "@10": {
+        "hit_rate": 0.931,
+        "precision": 0.0931
+      }
+    },
+    "Item-based CF (cosine)": {
+      "@1": {
+        "hit_rate": 0.426,
+        "precision": 0.426
+      },
+      "@3": {
+        "hit_rate": 0.736,
+        "precision": 0.24533333333333332
+      },
+      "@5": {
+        "hit_rate": 0.861,
+        "precision": 0.1722
+      },
+      "@10": {
+        "hit_rate": 0.934,
+        "precision": 0.09340000000000001
+      }
+    },
+    "Matrix factorisation (implicit ALS, 12 factors)": {
+      "@1": {
+        "hit_rate": 0.375,
+        "precision": 0.375
+      },
+      "@3": {
+        "hit_rate": 0.707,
+        "precision": 0.23566666666666666
+      },
+      "@5": {
+        "hit_rate": 0.795,
+        "precision": 0.159
+      },
+      "@10": {
+        "hit_rate": 0.87,
+        "precision": 0.087
+      }
+    }
+  },
+  "suggestions_for_template": {
+    "GK": [
+      {
+        "name": "Verbruggen",
+        "team": "BHA",
+        "price": 4.8,
+        "score": 7.13
+      },
+      {
+        "name": "Trafford",
+        "team": "LEE",
+        "price": 5.1,
+        "score": 4.77
+      },
+      {
+        "name": "Dubravka",
+        "team": "TOT",
+        "price": 3.9,
+        "score": 3.29
+      }
+    ],
+    "DEF": [
+      {
+        "name": "Calafiori",
+        "team": "ARS",
+        "price": 5.7,
+        "score": 6.41
+      },
+      {
+        "name": "Jacquet",
+        "team": "LIV",
+        "price": 5.2,
+        "score": 6.38
+      },
+      {
+        "name": "Gabriel",
+        "team": "ARS",
+        "price": 8.1,
+        "score": 5.82
+      }
+    ],
+    "MID": [
+      {
+        "name": "Barnes",
+        "team": "NEW",
+        "price": 6.2,
+        "score": 6.28
+      },
+      {
+        "name": "Palmer",
+        "team": "CHE",
+        "price": 9.6,
+        "score": 6.25
+      },
+      {
+        "name": "Manzambi",
+        "team": "AVL",
+        "price": 6.3,
+        "score": 5.4
+      }
+    ],
+    "FWD": [
+      {
+        "name": "Evanilson",
+        "team": "BOU",
+        "price": 6.7,
+        "score": 6.45
+      },
+      {
+        "name": "Isak",
+        "team": "LIV",
+        "price": 9.5,
+        "score": 5.53
+      },
+      {
+        "name": "Barry",
+        "team": "EVE",
+        "price": 5.7,
+        "score": 5.24
+      }
+    ]
+  },
+  "board": {
+    "players": 207,
+    "gameweeks": 13,
+    "best_sharpe": [
+      {
+        "name": "Haaland",
+        "team": "MCI",
+        "pos": "FWD",
+        "price": 15.7,
+        "mean": 6.85,
+        "vol": 3.95,
+        "sharpe": 0.91,
+        "max_drawdown": 14.54
+      },
+      {
+        "name": "Evanilson",
+        "team": "BOU",
+        "pos": "FWD",
+        "price": 6.7,
+        "mean": 5.85,
+        "vol": 3.02,
+        "sharpe": 0.86,
+        "max_drawdown": 9.38
+      },
+      {
+        "name": "Muharemovi\u0107",
+        "team": "LEE",
+        "pos": "DEF",
+        "price": 5.3,
+        "mean": 5.15,
+        "vol": 2.82,
+        "sharpe": 0.68,
+        "max_drawdown": 4.46
+      },
+      {
+        "name": "Tavernier",
+        "team": "BOU",
+        "pos": "MID",
+        "price": 6.9,
+        "mean": 5.92,
+        "vol": 4.05,
+        "sharpe": 0.66,
+        "max_drawdown": 8.85
+      },
+      {
+        "name": "Wirtz",
+        "team": "LIV",
+        "pos": "MID",
+        "price": 7.8,
+        "mean": 5.92,
+        "vol": 4.09,
+        "sharpe": 0.65,
+        "max_drawdown": 16.38
+      },
+      {
+        "name": "Verbruggen",
+        "team": "BHA",
+        "pos": "GK",
+        "price": 4.8,
+        "mean": 5.46,
+        "vol": 3.45,
+        "sharpe": 0.64,
+        "max_drawdown": 7.92
+      },
+      {
+        "name": "Vuskovic",
+        "team": "BHA",
+        "pos": "DEF",
+        "price": 5.4,
+        "mean": 5.85,
+        "vol": 4.36,
+        "sharpe": 0.6,
+        "max_drawdown": 11.54
+      },
+      {
+        "name": "De Cuyper",
+        "team": "BHA",
+        "pos": "DEF",
+        "price": 5.6,
+        "mean": 6.38,
+        "vol": 5.33,
+        "sharpe": 0.59,
+        "max_drawdown": 14.69
+      }
+    ],
+    "most_volatile": [
+      {
+        "name": "B.Fernandes",
+        "team": "MUN",
+        "mean": 4.0,
+        "vol": 6.22
+      },
+      {
+        "name": "Gro\u00df",
+        "team": "BHA",
+        "mean": 6.08,
+        "vol": 5.57
+      },
+      {
+        "name": "De Cuyper",
+        "team": "BHA",
+        "mean": 6.38,
+        "vol": 5.33
+      },
+      {
+        "name": "Tarkowski",
+        "team": "EVE",
+        "mean": 4.0,
+        "vol": 5.08
+      },
+      {
+        "name": "Henderson",
+        "team": "CHE",
+        "mean": 2.46,
+        "vol": 4.79
+      }
+    ],
+    "steadiest_6plus": [
+      {
+        "name": "Muharemovi\u0107",
+        "team": "LEE",
+        "mean": 5.15,
+        "vol": 2.82
+      },
+      {
+        "name": "Evanilson",
+        "team": "BOU",
+        "mean": 5.85,
+        "vol": 3.02
+      },
+      {
+        "name": "Verbruggen",
+        "team": "BHA",
+        "mean": 5.46,
+        "vol": 3.45
+      },
+      {
+        "name": "Raya",
+        "team": "ARS",
+        "mean": 5.0,
+        "vol": 3.67
+      },
+      {
+        "name": "Hill",
+        "team": "BOU",
+        "mean": 5.23,
+        "vol": 3.92
+      }
+    ],
+    "deepest_drawdown": [
+      {
+        "name": "Tarkowski",
+        "team": "EVE",
+        "mean": 4.0,
+        "max_drawdown": 23.0
+      },
+      {
+        "name": "McBurnie",
+        "team": "HUL",
+        "mean": 5.31,
+        "max_drawdown": 20.85
+      },
+      {
+        "name": "Gvardiol",
+        "team": "MCI",
+        "mean": 4.38,
+        "max_drawdown": 19.08
+      },
+      {
+        "name": "Gakpo",
+        "team": "LIV",
+        "mean": 3.08,
+        "max_drawdown": 18.77
+      },
+      {
+        "name": "O.Dango",
+        "team": "BRE",
+        "mean": 4.08,
+        "max_drawdown": 18.46
+      }
+    ]
+  },
+  "correlation": {
+    "teammates": 0.19308129848755584,
+    "different_teams": -0.008606325044240049
+  },
+  "squad_risk": {
+    "template": {
+      "players": 15,
+      "mean": 78.6923076923077,
+      "sd": 17.336784666255234,
+      "sd_if_independent": 15.57858490660521,
+      "diversification": 0.8985855916482468
+    }
+  }
+}
