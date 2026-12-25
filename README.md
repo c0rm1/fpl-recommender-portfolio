@@ -79,6 +79,18 @@ The [FPL API](https://fantasy.premierleague.com/api/bootstrap-static/) (`fetch.p
 - **Short series:** 13 gameweeks, so SDs and correlations are noisy, and the board should be read in bands, not ranks.
 - **Rebuild before you use it:** for the gameweek 17 deadline (19 December), re-run `fetch.py` that morning.
 
+## What's next
+
+The plan is to turn this from a one-off analysis into a small recommendation service.
+
+- [ ] **Run the tests on every push** with GitHub Actions. *Done when* the badge is on this page and green.
+- [ ] **Collect more than one snapshot.** Everything here is 1,000 squads from a single gameweek. *Done when* `fetch.py` stores each gameweek, and the evaluation predicts next week's transfers instead of a hidden player.
+- [ ] **Split the results by popularity.** The template players make the averages look good. *Done when* hit@k is reported separately for popular and rarely owned players.
+- [ ] **Serve it.** An API that takes a squad and returns ranked suggestions with a reason for each. *Done when* it answers in under 50 ms at the 95th percentile on a laptop, and the README shows how that was measured.
+- [ ] **Move the nearest-neighbour search to Rust.** *Done when* it returns the same players as the Python version, with a benchmark at 1,000 and 100,000 squads.
+- [ ] **Say when it doesn't know.** *Done when* unusual squads get the popularity list and are told so.
+- [ ] Add a licence.
+
 ## Rebuild
 
 ```
